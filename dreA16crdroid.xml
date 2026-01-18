@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <!-- Device Trees -->
+  <project path="device/oneplus/dre"
+           remote="github"
+           name="GarryStraitYT/android_device_oneplus_dre"
+           revision="crdroid-16.0" />
+  <!--project path="device/oneplus/dre" remote="github" name="LineageOS/android_device_oneplus_dre" revision="lineage-23.0" /-->
+  <!-- Kernel Trees -->
+  <project path="kernel/oneplus/sm4350"
+           remote="github"
+           name="GarryStraitYT/android_kernel_oneplus_sm4350"
+           revision="lineage-23.0" />
+  <!-- Vendor Trees -->
+  <project path="vendor/oneplus/dre"
+           remote="github"
+           name="GarryStraitYT/proprietary_vendor_oneplus_dre"
+           revision="lineage-23.0" />
+  <!-- Extra Trees -->
+  <project path="hardware/oneplus"
+           remote="github"
+           name="LineageOS/android_hardware_oneplus"
+           revision="lineage-23.0" />
+  <project path="hardware/oplus"
+           remote="github"
+           name="LineageOS/android_hardware_oplus"
+           revision="lineage-23.0" />
+  <project path="device/lineage/sepolicy"
+           remote="github"
+           name="LineageOS/android_device_lineage_sepolicy"
+           revision="lineage-23.0" />
+</manifest>
